@@ -1,6 +1,12 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Cable Strike",
+  "packageName": "com.kallzy.cablestrike",
+  "orientation": "landscape",
+  "permissions": [
+    "notification",
+    "audio",
+    "vibrate",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
